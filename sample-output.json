@@ -1,0 +1,1914 @@
+[
+  {
+    "companyNumber": "00445790",
+    "companyName": "TESCO PLC",
+    "companyStatus": "active",
+    "companyStatusDetail": null,
+    "companyType": "plc",
+    "companySubtype": null,
+    "jurisdiction": "england-wales",
+    "dateOfCreation": "1947-11-27",
+    "dateOfCessation": null,
+    "registeredOfficeAddress": {
+      "careOf": null,
+      "poBox": null,
+      "premises": null,
+      "addressLine1": "Tesco House, Shire Park",
+      "addressLine2": "Kestrel Way",
+      "locality": "Welwyn Garden City",
+      "region": null,
+      "postalCode": "AL7 1GA",
+      "country": "United Kingdom"
+    },
+    "sicCodes": [
+      "47110"
+    ],
+    "previousCompanyNames": [
+      {
+        "name": "TESCO STORES (HOLDINGS) PUBLIC LIMITED COMPANY",
+        "effectiveFrom": "1981-12-14",
+        "ceasedOn": "1983-08-25"
+      },
+      {
+        "name": "TESCO STORES (HOLDINGS) LIMITED",
+        "effectiveFrom": "1947-11-27",
+        "ceasedOn": "1981-12-14"
+      }
+    ],
+    "accounts": {
+      "nextDue": "2027-08-26",
+      "nextMadeUpTo": "2027-02-26",
+      "overdue": false,
+      "lastAccountsMadeUpTo": "2026-02-28",
+      "lastAccountsType": "group",
+      "accountingReferenceDate": {
+        "day": "26",
+        "month": "02"
+      }
+    },
+    "confirmationStatement": {
+      "nextDue": "2027-07-02",
+      "nextMadeUpTo": "2027-06-18",
+      "overdue": false,
+      "lastMadeUpTo": "2026-06-18"
+    },
+    "hasCharges": false,
+    "hasInsolvencyHistory": false,
+    "canFile": true,
+    "officers": [
+      {
+        "name": "TAYLOR, Christopher Jon",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": null,
+        "dateOfBirth": null,
+        "appointedOn": "2025-04-14",
+        "resignedOn": null,
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "BECKER, Wendy Mira",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 11,
+          "year": 1965
+        },
+        "appointedOn": "2026-11-01",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "BETHELL, Melissa",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1974
+        },
+        "appointedOn": "2018-09-24",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "BODSON, Bertrand Jean Francois",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Belgian",
+        "dateOfBirth": {
+          "month": 6,
+          "year": 1975
+        },
+        "appointedOn": "2021-06-01",
+        "resignedOn": null,
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "FAIRBAIRN, Carolyn Julie",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1960
+        },
+        "appointedOn": "2023-09-01",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "GILLILAND, Stewart Charles",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1957
+        },
+        "appointedOn": "2018-03-05",
+        "resignedOn": null,
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "KENNEDY, Christopher John",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 1,
+          "year": 1964
+        },
+        "appointedOn": "2025-02-20",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "MURPHY, Gerard Martin",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British,Irish",
+        "dateOfBirth": {
+          "month": 11,
+          "year": 1955
+        },
+        "appointedOn": "2023-09-01",
+        "resignedOn": null,
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "MURPHY, Ken",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Irish",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1966
+        },
+        "appointedOn": "2020-10-01",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Shire Park",
+          "addressLine1": "Kestrel Way",
+          "addressLine2": null,
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "NAWAZ, Imran",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Luxembourger",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1973
+        },
+        "appointedOn": "2021-05-01",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "SILVER, Caroline Louise",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1962
+        },
+        "appointedOn": "2022-10-01",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "WHITWORTH, Karen Tracy",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 8,
+          "year": 1969
+        },
+        "appointedOn": "2021-06-18",
+        "resignedOn": null,
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "AGER, Rowley Stuart",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": null,
+        "appointedOn": null,
+        "resignedOn": "2004-03-15",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "LENNARK, Darren Elliot",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": null,
+        "dateOfBirth": null,
+        "appointedOn": "2016-07-01",
+        "resignedOn": "2016-08-10",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "LLOYD, Jonathan Mark",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": null,
+        "appointedOn": "2006-12-14",
+        "resignedOn": "2015-01-12",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "LLOYD, Jonathan Mark",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": null,
+        "appointedOn": "2005-07-18",
+        "resignedOn": "2006-12-14",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "MOORE, Paul Anthony",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": null,
+        "dateOfBirth": null,
+        "appointedOn": "2015-01-12",
+        "resignedOn": "2016-06-30",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "NEVILLE-ROLFE, Lucy Jeanne, Ms.",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": null,
+        "appointedOn": "2004-03-15",
+        "resignedOn": "2006-12-14",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "THOMSON, Sara",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": null,
+        "dateOfBirth": null,
+        "appointedOn": "2024-12-17",
+        "resignedOn": "2025-04-14",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "WELCH, Robert John",
+        "role": "secretary",
+        "occupation": null,
+        "nationality": null,
+        "dateOfBirth": null,
+        "appointedOn": "2016-08-10",
+        "resignedOn": "2024-12-17",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "AGER, Rowley Stuart",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1945
+        },
+        "appointedOn": "1992-10-05",
+        "resignedOn": "2004-02-27",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "ALLAN, John Murray",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 8,
+          "year": 1948
+        },
+        "appointedOn": "2015-03-01",
+        "resignedOn": "2023-06-16",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "ALLEN, Charles Lamb",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 1,
+          "year": 1957
+        },
+        "appointedOn": "1999-02-19",
+        "resignedOn": "2010-07-02",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Stornoway House 13 Cleveland Row",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW1A 1GG",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "ARMOUR, Mark Henry",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1954
+        },
+        "appointedOn": "2013-09-02",
+        "resignedOn": "2021-06-25",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "BENJAMIN, Victor Woolf",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1935
+        },
+        "appointedOn": null,
+        "resignedOn": "1996-06-07",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "The End House Sandy Lane",
+          "addressLine2": "Colemans Hatch",
+          "locality": "Hartfield",
+          "region": "East Sussex",
+          "postalCode": "TN7 4ER",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "BRASHER, Richard William Peter",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 5,
+          "year": 1961
+        },
+        "appointedOn": "2004-03-15",
+        "resignedOn": "2012-03-15",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "BROADBENT, Richard John, Sir",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 4,
+          "year": 1953
+        },
+        "appointedOn": "2011-07-02",
+        "resignedOn": "2015-03-01",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "BULLOCK, Gareth Richard",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 11,
+          "year": 1953
+        },
+        "appointedOn": "2010-07-02",
+        "resignedOn": "2015-03-05",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "CESCAU, Patrick Jean Pierre",
+        "role": "director",
+        "occupation": null,
+        "nationality": "French",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1948
+        },
+        "appointedOn": "2009-02-01",
+        "resignedOn": "2015-04-07",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "CHAMBERS, Stuart John",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 5,
+          "year": 1956
+        },
+        "appointedOn": "2010-07-02",
+        "resignedOn": "2015-06-26",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "CHASE, Rodney Frank",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 5,
+          "year": 1943
+        },
+        "appointedOn": "2002-07-01",
+        "resignedOn": "2010-07-02",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "4 Eaton Terrace",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW1W 8EZ",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "CLARKE, Philip Andrew",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1960
+        },
+        "appointedOn": "1998-11-16",
+        "resignedOn": "2014-09-01",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "COOK, Karen Rachel",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 8,
+          "year": 1953
+        },
+        "appointedOn": "2004-10-01",
+        "resignedOn": "2013-02-23",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "COUSINS, Richard John",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1959
+        },
+        "appointedOn": "2014-11-01",
+        "resignedOn": "2017-01-03",
+        "countryOfResidence": "Uk",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "DARNELL, Michael",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1933
+        },
+        "appointedOn": null,
+        "resignedOn": "1994-05-20",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Chestnut Tree Farm",
+          "addressLine2": null,
+          "locality": "Burwell",
+          "region": "Cambridgeshire",
+          "postalCode": "CB5 0BH",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "DAVIES, Evan Mervyn",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 11,
+          "year": 1952
+        },
+        "appointedOn": "2003-07-07",
+        "resignedOn": "2008-10-31",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "1 Drayton Gardens",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW10 9RY",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "EINSMANN, Harald, Dr",
+        "role": "director",
+        "occupation": null,
+        "nationality": "German",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1934
+        },
+        "appointedOn": "1999-04-01",
+        "resignedOn": "2010-07-02",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "43 Chester Square",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW1W 9EA",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "GARDINER, John Anthony",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 6,
+          "year": 1936
+        },
+        "appointedOn": null,
+        "resignedOn": "2004-04-02",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "GARFIELD, Olivia",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1975
+        },
+        "appointedOn": "2013-04-01",
+        "resignedOn": "2015-02-28",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "GARNIER, Thierry Dominique Gerard",
+        "role": "director",
+        "occupation": null,
+        "nationality": "French",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1966
+        },
+        "appointedOn": "2021-04-30",
+        "resignedOn": "2026-05-06",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "GILDERSLEEVE, John",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1944
+        },
+        "appointedOn": null,
+        "resignedOn": "2004-02-27",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "GOLSBY, Stephen William",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1954
+        },
+        "appointedOn": "2016-10-01",
+        "resignedOn": "2022-06-17",
+        "countryOfResidence": "Thailand",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "GROTE, Byron Elmer",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1948
+        },
+        "appointedOn": "2015-05-01",
+        "resignedOn": "2024-06-14",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "HANNA, Kenneth George",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 4,
+          "year": 1953
+        },
+        "appointedOn": "2009-04-01",
+        "resignedOn": "2015-06-26",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Oakview The Leigh",
+          "addressLine2": "Coombe Hill Road",
+          "locality": "Kingston Upon Thames",
+          "region": "Surrey",
+          "postalCode": "KT2 7DU",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "HIGGINSON, Andrew Thomas",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1957
+        },
+        "appointedOn": "1997-11-17",
+        "resignedOn": "2012-09-01",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "HYDON, Kenneth John",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 11,
+          "year": 1944
+        },
+        "appointedOn": "2004-02-23",
+        "resignedOn": "2013-02-23",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "The Maples Crowsley Road",
+          "addressLine2": "Shiplake",
+          "locality": "Henley On Thames",
+          "region": "Oxfordshire",
+          "postalCode": "RG9 3LD",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "JAMES, Lesley",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 4,
+          "year": 1949
+        },
+        "appointedOn": "1995-02-06",
+        "resignedOn": "1999-04-30",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Anne Seawood Lodge Ponsbourne Park",
+          "addressLine2": "Newgate Street Village",
+          "locality": "Hertford",
+          "region": "Hertforshire",
+          "postalCode": "SG13 8QT",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "JONES, Miah Gwynfor",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1948
+        },
+        "appointedOn": "1992-01-14",
+        "resignedOn": "1998-06-11",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Box Farm Reynoldston",
+          "addressLine2": null,
+          "locality": "Swansea",
+          "region": null,
+          "postalCode": "SA3 1AA",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "KREJSA, Francis Rudolph Nelson",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 10,
+          "year": 1925
+        },
+        "appointedOn": null,
+        "resignedOn": "1993-03-31",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Wood End Brendon Drive",
+          "addressLine2": null,
+          "locality": "Esher",
+          "region": "Surrey",
+          "postalCode": "KT10 9EQ",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "LEAHY, Terence Patrick, Sir",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1956
+        },
+        "appointedOn": "1992-10-05",
+        "resignedOn": "2011-03-02",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "LEWIS, David John",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1965
+        },
+        "appointedOn": "2014-09-01",
+        "resignedOn": "2020-09-30",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "MACLAURIN, Ian Charter, Lord",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1937
+        },
+        "appointedOn": null,
+        "resignedOn": "1997-06-06",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "14 Great College Street",
+          "addressLine2": "Westminster",
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW1P 3RX",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "MALPAS, Alfred David",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 11,
+          "year": 1939
+        },
+        "appointedOn": null,
+        "resignedOn": "1997-02-21",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Riverside House",
+          "addressLine2": "Lea Road",
+          "locality": "Waltham Abbey",
+          "region": "Essex",
+          "postalCode": null,
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "MASON, Timothy John Rollit",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1957
+        },
+        "appointedOn": "1995-02-06",
+        "resignedOn": "2012-12-06",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "MCCALL, Carolyn Julia",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1961
+        },
+        "appointedOn": "2005-03-01",
+        "resignedOn": "2008-04-10",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "MCILWEE, Laurence Patrick",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 6,
+          "year": 1962
+        },
+        "appointedOn": "2009-01-27",
+        "resignedOn": "2014-04-04",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "MELBOURN, John William",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 10,
+          "year": 1937
+        },
+        "appointedOn": "1996-04-15",
+        "resignedOn": "2002-06-14",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "4 Berkeley Gardens",
+          "addressLine2": "Claygate",
+          "locality": "Esher",
+          "region": "Surrey",
+          "postalCode": "KT10 0TP",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "MORALI, Veronique",
+        "role": "director",
+        "occupation": null,
+        "nationality": "French",
+        "dateOfBirth": {
+          "month": 9,
+          "year": 1958
+        },
+        "appointedOn": "2000-09-18",
+        "resignedOn": "2005-02-28",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "7 Rue De La Chaise",
+          "addressLine2": null,
+          "locality": "Paris 75007",
+          "region": null,
+          "postalCode": "FOREIGN",
+          "country": "France"
+        },
+        "identification": null
+      },
+      {
+        "name": "NEVILLE-ROLFE, Lucy Jeanne, Ms.",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 1,
+          "year": 1953
+        },
+        "appointedOn": "2006-12-14",
+        "resignedOn": "2013-01-02",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "O'CATHAIN, Detta, Baroness",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1938
+        },
+        "appointedOn": null,
+        "resignedOn": "2000-06-15",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "C129 Parliament View Apartments",
+          "addressLine2": "1 Albert Embankment",
+          "locality": "London",
+          "region": null,
+          "postalCode": "SE1 7XN",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "OLSSON, Anders Bertil Mikael",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Swedish",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1957
+        },
+        "appointedOn": "2014-11-01",
+        "resignedOn": "2021-06-25",
+        "countryOfResidence": "Netherlands",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "OPPENHEIMER, Deanna Watson",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 4,
+          "year": 1958
+        },
+        "appointedOn": "2012-03-01",
+        "resignedOn": "2021-06-25",
+        "countryOfResidence": "United States",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "PADOVAN, John Mario Faskally",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 5,
+          "year": 1938
+        },
+        "appointedOn": null,
+        "resignedOn": "1994-05-20",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "15 Lord North Street",
+          "addressLine2": "Westminster",
+          "locality": "London",
+          "region": null,
+          "postalCode": "SW1P 3LD",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "PATTERSON, Simon Iain",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 5,
+          "year": 1973
+        },
+        "appointedOn": "2016-04-01",
+        "resignedOn": "2022-06-17",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "PIMLOTT, Graham Fenwick",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 10,
+          "year": 1949
+        },
+        "appointedOn": "1993-03-01",
+        "resignedOn": "2005-05-23",
+        "countryOfResidence": "England",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "79 Beckwith Road",
+          "addressLine2": null,
+          "locality": "London",
+          "region": null,
+          "postalCode": "SE24 9LQ",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "PLATT, Elizabeth Alison",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1962
+        },
+        "appointedOn": "2016-04-01",
+        "resignedOn": "2025-06-12",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "POTTS, David Thomas",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 3,
+          "year": 1957
+        },
+        "appointedOn": "1998-11-16",
+        "resignedOn": "2011-12-07",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "POWNALL, Lindsey Jane",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 1,
+          "year": 1962
+        },
+        "appointedOn": "2016-04-01",
+        "resignedOn": "2023-06-16",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "REID, David Edward",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1947
+        },
+        "appointedOn": "2004-04-02",
+        "resignedOn": "2011-11-30",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "REID, David Edward",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1947
+        },
+        "appointedOn": null,
+        "resignedOn": "2003-12-31",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "New Tesco House",
+          "addressLine2": "Delamare Road",
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "STEWART, Alan James",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 4,
+          "year": 1960
+        },
+        "appointedOn": "2014-09-23",
+        "resignedOn": "2021-04-30",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      },
+      {
+        "name": "TAMMENOMS BAKKER, Jacqueline Anne",
+        "role": "director",
+        "occupation": null,
+        "nationality": "Netherlands",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1953
+        },
+        "appointedOn": "2009-01-01",
+        "resignedOn": "2015-02-28",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": "Tesco House",
+          "addressLine1": "Delamare Road",
+          "addressLine2": null,
+          "locality": "Cheshunt",
+          "region": "Hertfordshire",
+          "postalCode": "EN8 9SL",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "TUFFIN, Dennis Charles",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 12,
+          "year": 1933
+        },
+        "appointedOn": null,
+        "resignedOn": "1994-05-20",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Northdowns The Street",
+          "addressLine2": "Boxley",
+          "locality": "Maidstone",
+          "region": "Kent",
+          "postalCode": "ME14 3DY",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "WEMMS, John Michael",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 2,
+          "year": 1940
+        },
+        "appointedOn": null,
+        "resignedOn": "2000-06-15",
+        "countryOfResidence": null,
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Diggswell Watermill",
+          "addressLine2": "Diggswell Lane",
+          "locality": "Welwyn",
+          "region": "Hertfordshire",
+          "postalCode": "AL6 0SW",
+          "country": null
+        },
+        "identification": null
+      },
+      {
+        "name": "WILSON, Charles",
+        "role": "director",
+        "occupation": null,
+        "nationality": "British",
+        "dateOfBirth": {
+          "month": 7,
+          "year": 1965
+        },
+        "appointedOn": "2018-03-05",
+        "resignedOn": "2018-07-16",
+        "countryOfResidence": "United Kingdom",
+        "address": {
+          "careOf": null,
+          "poBox": null,
+          "premises": null,
+          "addressLine1": "Tesco House, Shire Park",
+          "addressLine2": "Kestrel Way",
+          "locality": "Welwyn Garden City",
+          "region": null,
+          "postalCode": "AL7 1GA",
+          "country": "United Kingdom"
+        },
+        "identification": null
+      }
+    ],
+    "officersCount": 75,
+    "personsWithSignificantControl": [],
+    "pscCount": 0,
+    "source": "companies-house-api",
+    "fetchedAt": "2026-11-28T17:29:28.638Z"
+  }
+]
